@@ -1,6 +1,17 @@
-Alex Allen. Economics, Vanderbilt '26. Jonesboro, Arkansas.
+# Alex Allen
+
+Economics, Vanderbilt '26. Jonesboro, Arkansas.
 
 I study how prices get set, in power, credit, sports and prediction markets, using Python and SQL. I check the data before I trust a result, and I publish what didn't work too.
+
+<a href="https://alexanderallen7.github.io/auto-loan-forensics/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/car_loans_dark.png">
+    <img alt="Yearly return on U.S. car loans by interest rate. It climbs until about 16%, levels off, and falls at the highest rates." src="images/car_loans_light.png" width="720">
+  </picture>
+</a>
+
+From [auto-loan-forensics](https://github.com/alexanderallen7/auto-loan-forensics).
 
 | Project | What it found | Tools |
 |---|---|---|
