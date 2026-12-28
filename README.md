@@ -1,0 +1,16 @@
+Alex Allen. Economics, Vanderbilt '26. Jonesboro, Arkansas.
+
+I study how prices get set, in power, credit, sports and prediction markets, using Python and SQL. I check the data before I trust a result, and I publish what didn't work too.
+
+| Project | What it found | Tools |
+|---|---|---|
+| [power-price-forensics](https://github.com/alexanderallen7/power-price-forensics) ([site](https://alexanderallen7.github.io/power-price-forensics/)) | Texas power prices spike about three times as often as California's. My forecasting model made the day-ahead price less accurate in all 4 markets. | Python, DuckDB, LightGBM, D3 |
+| [auto-loan-forensics](https://github.com/alexanderallen7/auto-loan-forensics) ([site](https://alexanderallen7.github.io/auto-loan-forensics/)) | In registered U.S. car loan deals, loans old enough to judge averaged an 11.3% rate and returned 7.8% a year after losses, leaving out subsidized rates. Past about 16%, the extra interest went to cover extra losses. | Python, Excel, Power BI, dbt, Databricks, R |
+| [ecommerce-sql-analytics](https://github.com/alexanderallen7/ecommerce-sql-analytics) | Only 3.0% of an online marketplace's customers ordered more than once. | PostgreSQL, Python, Docker |
+| [nba-attendance-analytics](https://github.com/alexanderallen7/nba-attendance-analytics) ([dashboard](https://public.tableau.com/app/profile/alexander.allen6116/viz/NBAHomeAttendance-WhatDrivesFillRate2013-14to2022-23/NBAHomeAttendance)) | Saturday games fill 4.9 points more of the arena than Monday games. Back-to-backs show no difference. | SQL, Python, Tableau |
+| [pm-efficiency](https://github.com/alexanderallen7/pm-efficiency) | Kalshi and Polymarket prices on the same bet are typically half a cent apart, and costs erase most of the arbitrage. | Python, SQL |
+| [nba-winpred](https://github.com/alexanderallen7/nba-winpred) | My model loses to the closing line. Knowing who played closes about a quarter of the gap. | Python, scikit-learn, XGBoost |
+| [pm-meanrev](https://github.com/alexanderallen7/pm-meanrev) | Buying a team after its price drops during a game didn't make money after costs. A correction is dated December 28. | Python |
+| [portfolio-risk-analytics](https://github.com/alexanderallen7/portfolio-risk-analytics) | A 15-stock portfolio's extra return over SPY can't be told apart from zero once market risk is counted. | Python |
+
+alexanderallen722@gmail.com | [linkedin.com/in/alex-allen-4076b429a](https://www.linkedin.com/in/alex-allen-4076b429a)
